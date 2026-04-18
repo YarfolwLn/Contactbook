@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Контактная книга</string>
+
+    <string name="title_contact_book">Контактная книга</string>
+    <string name="title_contact_info">Контактная информация</string>
+
+    <string name="label_phone">Телефон:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_office_address">Адрес офиса:</string>
+
+    <string name="contact_phone">+7 (495) 123-45-67</string>
+    <string name="contact_email">contact@example.com</string>
+    <string name="office_address">Санкт-Петербург, координаты: 60.0237, 30.2289</string>
+
+    <string name="button_call">Позвонить</string>
+    <string name="button_email">Написать email</string>
+    <string name="button_map">Показать офис на карте</string>
+    <string name="button_share">Поделиться контактом</string>
+
+    <string name="toast_permission_denied">Разрешение на звонки не получено</string>
+    <string name="toast_no_telephony">Это устройство не поддерживает звонки</string>
+    <string name="toast_no_call_app">Приложение для звонков не найдено</string>
+    <string name="toast_no_email_app">Приложение для почты не найдено</string>
+    <string name="toast_no_map_app">Приложение для карт не найдено</string>
+    <string name="toast_no_share_app">Нет приложений для отправки текста</string>
+
+    <string name="share_contact_text">Контакт: %1$s, %2$s</string>
+
+    <string name="chooser_share_title">Поделиться контактом через</string>
+
+    <string name="phone_number_raw">+74951234567</string>
+    <string name="email_subject">Обращение</string>
+    <string name="office_lat">60.0237</string>
+    <string name="office_lon">30.2289</string>
+    <string name="office_label">Наш офис</string>
+</resources>
