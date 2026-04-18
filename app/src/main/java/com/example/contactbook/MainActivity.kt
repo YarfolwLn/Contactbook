@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
 import com.example.contactbook.ui.theme.ContactbookTheme
-
+import androidx.compose.ui.tooling.preview.Preview
 class MainActivity : ComponentActivity() {
 
     private val callPermissionLauncher = registerForActivityResult(
@@ -337,5 +337,19 @@ fun ContactBookScreen(
                 }
             }
         }
+    }
+}
+@Preview(
+    name = "Contact Book Screen"
+)
+@Composable
+fun PreviewContactBookScreenLight() {
+    ContactbookTheme {
+        ContactBookScreen(
+            onMakeCall = {},
+            onSendEmail = {},
+            onShowMap = {},
+            onShareContact = {}
+        )
     }
 }
